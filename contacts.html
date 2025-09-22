@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200, initial-scale=1.0">
+    <title>Контакты - SEO Renta</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/additional-pages.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-text">SEO</span>
+                    <span class="logo-accent">Renta</span>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="employers.html">Работодателям</a></li>
+                    <li><a href="specialists.html">Специалистам</a></li>
+                    <li><a href="courses.html">Курсы</a></li>
+                    <li><a href="blog.html">Блог</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html" class="active">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="contact-button">Связаться</button>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Контакты</h1>
+            <p>Свяжитесь с нами любым удобным способом — ответим в течение часа в рабочее время</p>
+        </div>
+    </section>
+
+    <section class="contacts-content">
+        <div class="container">
+            <div class="contacts-grid">
+                <div class="contact-form-section">
+                    <h2>Получить консультацию</h2>
+                    <p>Расскажите о своем проекте, и мы подберем подходящего SEO-специалиста</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Ваше имя *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Компания</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="website">Сайт</label>
+                            <input type="url" id="website" name="website" placeholder="https://example.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Что вас интересует? *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Выберите услугу</option>
+                                <option value="specialist">Подбор SEO-специалиста</option>
+                                <option value="audit">SEO-аудит сайта</option>
+                                <option value="courses">Обучение SEO</option>
+                                <option value="consulting">Консультация по SEO</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="budget">Бюджет на SEO в месяц</label>
+                            <select id="budget" name="budget">
+                                <option value="">Выберите диапазон</option>
+                                <option value="50-100">50 000 - 100 000 руб.</option>
+                                <option value="100-200">100 000 - 200 000 руб.</option>
+                                <option value="200-500">200 000 - 500 000 руб.</option>
+                                <option value="500+">Свыше 500 000 руб.</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Расскажите о проекте *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Опишите ваш бизнес, цели, текущую ситуацию с SEO..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="agreement" required>
+                                <span class="checkmark"></span>
+                                Согласен с <a href="#" target="_blank">политикой обработки персональных данных</a>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">Отправить заявку</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info-section">
+                    <div class="contact-info">
+                        <h3>Контактная информация</h3>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@seorenta.ru">info@seorenta.ru</a></p>
+                                <p><a href="mailto:support@seorenta.ru">support@seorenta.ru</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h4>Телефон</h4>
+                                <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                                <p>Пн-Пт: 9:00 - 18:00 (МСК)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">💬</div>
+                            <div class="contact-details">
+                                <h4>Мессенджеры</h4>
+                                <p><a href="https://t.me/seorenta" target="_blank">Telegram</a></p>
+                                <p><a href="https://wa.me/74951234567" target="_blank">WhatsApp</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Офис</h4>
+                                <p>г. Москва, ул. Тверская, д. 1</p>
+                                <p>БЦ "Центральный", офис 501</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="working-hours">
+                        <h3>Режим работы</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span>Понедельник - Пятница</span>
+                                <span>9:00 - 18:00</span>
+                            </div>
+                            <div class="hours-item">
+                                <span>Суббота</span>
+                                <span>10:00 - 16:00</span>
+                            </div>
+                            <div class="hours-item">
+                                <span>Воскресенье</span>
+                                <span>Выходной</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="response-time">
+                        <h3>Время ответа</h3>
+                        <div class="response-list">
+                            <div class="response-item">
+                                <span>📧 Email</span>
+                                <span>До 1 часа</span>
+                            </div>
+                            <div class="response-item">
+                                <span>📞 Телефон</span>
+                                <span>Сразу</span>
+                            </div>
+                            <div class="response-item">
+                                <span>💬 Мессенджеры</span>
+                                <span>До 15 минут</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="container">
+            <h2>Как нас найти</h2>
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <div class="map-content">
+                        <h3>📍 Наш офис в Москве</h3>
+                        <p>г. Москва, ул. Тверская, д. 1<br>БЦ "Центральный", офис 501</p>
+                        <p><strong>Ближайшее метро:</strong> Охотный ряд, Театральная</p>
+                        <p><strong>Время в пути:</strong> 3 минуты пешком от метро</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-contacts">
+        <div class="container">
+            <h2>Часто задаваемые вопросы</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>Как быстро вы отвечаете на заявки?</h3>
+                    <p>В рабочее время отвечаем в течение часа. Если заявка поступила вечером или в выходные, ответим в первой половине следующего рабочего дня.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Можно ли получить консультацию бесплатно?</h3>
+                    <p>Да, первичная консультация всегда бесплатна. Мы обсудим ваши задачи и предложим варианты решения.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Работаете ли вы с регионами?</h3>
+                    <p>Конечно! Мы работаем с клиентами по всей России и СНГ. Большинство процессов происходит удаленно.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Какой минимальный бюджет для работы?</h3>
+                    <p>Минимальный бюджет зависит от сложности проекта. Обычно стартуем от 50 000 рублей в месяц.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <span class="logo-text">SEO</span>
+                        <span class="logo-accent">Renta</span>
+                    </div>
+                    <p>Выделенные SEO-специалисты под нашей ответственностью</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="employers.html">Для работодателей</a></li>
+                        <li><a href="specialists.html">Для специалистов</a></li>
+                        <li><a href="courses.html">Обучение SEO</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Компания</h4>
+                    <ul>
+                        <li><a href="about.html">О нас</a></li>
+                        <li><a href="blog.html">Блог</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>Email: info@seorenta.ru</p>
+                    <p>Телефон: +7 (495) 123-45-67</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SEO Renta. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+    <script>
+        // Form submission handler
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Simple validation
+            if (!data.name || !data.email || !data.message || !data.service) {
+                alert('Пожалуйста, заполните все обязательные поля');
+                return;
+            }
+            
+            if (!data.agreement) {
+                alert('Необходимо согласиться с политикой обработки персональных данных');
+                return;
+            }
+            
+            // Simulate form submission
+            const submitBtn = this.querySelector('button[type="submit"]');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Отправляем...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                alert('Спасибо! Ваша заявка отправлена. Мы свяжемся с вами в течение часа.');
+                this.reset();
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
